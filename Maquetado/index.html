@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-key="title">María Bonita — Tortillas Hechas a Mano</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar" aria-label="Barra de navegación">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">MB</div>
+        <span data-key="brand">María Bonita</span>
+      </div>
+      <button class="hamburger" id="hamburger-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" role="navigation" aria-label="Enlaces principales" id="nav-links">
+        <a href="#inicio" data-key="inicio">Inicio</a>
+        <a href="#historia" data-key="historia">Historia</a>
+        <a href="#mision" data-key="mision">Conoce más</a>
+        <a href="#productos" data-key="productos">Productos</a>
+        <a href="#recetas" data-key="recetas">Recetas</a>
+      </nav>
+      <div class="nav-actions">
+        <select id="language-toggle" aria-label="Seleccionar idioma">
+          <option value="es">Español</option>
+          <option value="en">English</option>
+        </select>
+        <select id="currency-toggle" aria-label="Seleccionar moneda">
+          <option value="MXN">MXN</option>
+          <option value="USD">USD</option>
+        </select>
+        <button id="toggle-cart-btn" class="icon-btn" aria-label="Abrir carrito">
+          <i class="fas fa-shopping-cart"></i> <span id="cart-count" class="cart-count">0</span>
+        </button>
+        <button id="open-login-btn" class="btn-primary" data-key="login">Iniciar sesión</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-slider" id="hero-slider">
+        <div class="hero-slide" style="background-image: url('https://www.cocinadelirante.com/800x600/filters:format(webp):quality(75)/sites/default/files/images/2022/05/comohacertortillasdesabores.jpg');">
+          <h1 data-key="hero1_title">Tortillas Auténticas Hechas con productos naturales</h1>
+          <p data-key="hero1_text">Elaboradas con amor y tradición mexicana, perfectas para cualquier platillo.</p>
+          <div class="buttons">
+            <button class="btn btn-explore" onclick="window.location.href='#productos'" data-key="explore_products">Explorar Productos</button>
+            <button class="btn btn-learn" onclick="window.location.href='#mision'" data-key="learn_more">Conocer Más</button>
+          </div>
+        </div>
+        <div class="hero-slide" style="background-image: url('https://i.ytimg.com/vi/fAeppDz5PvM/maxresdefault.jpg');">
+          <h1 data-key="hero2_title">Sabores que Unen Generaciones</h1>
+          <p data-key="hero2_text">Desde 1995, conectamos familias con tortillas frescas y auténticas.</p>
+          <div class="buttons">
+            <button class="btn btn-explore" onclick="window.location.href='#productos'" data-key="explore_products">Explorar Productos</button>
+            <button class="btn btn-learn" onclick="window.location.href='#historia'" data-key="our_history">Nuestra Historia</button>
+          </div>
+        </div>
+        <div class="hero-slide" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn=QEuwFOSRszFTDpMkF-nt1RVwMbwpWTxxHcPA&s');">
+          <h1 data-key="hero3_title">Artesanía Mexicana en Cada Bocado</h1>
+          <p data-key="hero3_text">Ingredientes seleccionados y procesos tradicionales para un sabor único.</p>
+          <div class="buttons">
+            <button class="btn btn-explore" onclick="window.location.href='#productos'" data-key="explore_products">Explorar Productos</button>
+            <button class="btn btn-learn" onclick="window.location.href='#recetas'" data-key="view_recipes">Ver Recetas</button>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-dot" data-index="0" aria-label="Ir a diapositiva 1"></button>
+        <button class="slider-dot" data-index="1" aria-label="Ir a diapositiva 2"></button>
+        <button class="slider-dot" data-index="2" aria-label="Ir a diapositiva 3"></button>
+      </div>
+      <button class="slider-nav prev" id="prev-slide" aria-label="Diapositiva anterior">❮</button>
+      <button class="slider-nav next" id="next-slide" aria-label="Diapositiva siguiente">❯</button>
+    </section>
+    <section id="historia" class="container">
+     <section class="historia">
+  <h2>Historia</h2>
+  <p>
+    Desde hace más de 30 años, María Bonita se dedica a preservar la tradición de las tortillas 
+    hechas a mano, celebrando los sabores que han unido a generaciones mexicanas.
+  </p>
+  <p>
+    Lo que comenzó en 1995 como una pequeña tortillería familiar en el corazón de México, hoy es 
+    una marca que honra el maíz criollo, las técnicas ancestrales y el arte de cocinar con el alma.
+  </p>
+  <p>
+    Con el paso del tiempo hemos perfeccionado nuestros procesos, seleccionando maíces de alta 
+    calidad para ofrecer tortillas auténticas, llenas de historia y sabor mexicano.
+  </p>
+</section>
+
+    </section>
+    <section id="mision" class="container">
+      <div class="header">
+        <h1 data-key="mision_title">Misión y Visión</h1>
+        <p data-key="mision_text">Una presentación elegante y artesanal inspirada en la tradición del maíz, la cocina mexicana y el toque cálido de una tortillería auténtica.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="#bf8b4b" stroke-width="1.7">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l3 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+            </svg>
+          </div>
+          <div class="title" data-key="misionTitulo">Nuestra Misión</div>
+          <div class="desc" data-key="misionTexto">Elaborar tortillas frescas y cálidas todos los días, utilizando maíz seleccionado y procesos tradicionales que conservan el sabor auténtico de hogar. Buscamos llevar a cada mesa un producto noble, artesanal y lleno de historia mexicana.</div>
+        </div>
+        <div class="card">
+          <div class="icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="#d4a373" stroke-width="1.7">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.364 6.364l-2.121-2.121M8.757 8.757L6.636 6.636m10.728 0l-2.121 2.121M8.757 15.243l-2.121 2.121" />
+            </svg>
+          </div>
+          <div class="title" data-key="visionTitulo">Nuestra Visión</div>
+          <div class="desc" data-key="visionTexto">Ser reconocidos como la tortillería artesanal más querida de la región, destacando por calidad, calidez y respeto por nuestra herencia culinaria. Queremos llevar el sabor del maíz auténtico a más familias, más mesas y más generaciones.</div>
+        </div>
+      </div>
+    </section>
+    <section id="recetas" class="container">
+      <h2 data-key="recetas">Recetario</h2>
+      <p class="lead" data-key="recetas_text">Ideas deliciosas para disfrutar tus tortillas hechas a mano.</p>
+      <div class="recipe-grid">
+        <div class="recipe-card" data-id="1" data-name="Tacos al Pastor" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn=SUEP0c-RiaT56u6y3XM9AfnKtSw7VuMQ3Lfg&s" data-description="Deliciosos tacos con carne marinada, piña y salsa casera. Perfectos para una comida familiar." data-ingredients="Carne de cerdo, piña, cebolla, cilantro, salsa de chile, tortillas de maíz" data-steps="1. Marinar la carne con chiles y especias. 2. Cocinar en un trompo o sartén. 3. Servir en tortillas con piña y salsa.">
+          <img src="https://images.getrecipekit.com/20240719202231-srf-20pork-20collar-20tacos-20al-20pastor-2-35836-20-1.jpg?aspect_ratio=1:1&quality=90&" alt="Tacos al Pastor">
+          <h3 data-key="receta1">Tacos al Pastor</h3>
+          <p data-key="receta1_desc">Deliciosos tacos con carne marinada, piña y salsa casera.</p>
+          <button class="btn-primary view-recipe-btn" data-key="view_recipe">Ver Receta</button>
+        </div>
+        <div class="recipe-card" data-id="2" data-name="Quesadillas de Queso" data-image="https://storage.googleapis.com/avena-recipes-v2/2019/10/1571781559329.jpeg" data-description="Queso fundido dentro de una tortilla recién hecha, acompañadas con guacamole y salsa roja." data-ingredients="Queso Oaxaca, tortillas de maíz, guacamole, salsa roja" data-steps="1. Calentar la tortilla en un comal. 2. Agregar queso y doblar. 3. Cocinar hasta que el queso se derrita. 4. Servir con guacamole.">
+          <img src="https://i.redd.it/hows-my-quesadilla-game-v0-of3sid6lkkrc1.jpg?width=4000&format=pjpg&auto=webp&s=349c75bc6eb4cf9fd52cf04bd89af83c3a17f5d9" alt="Quesadillas de Queso">
+          <h3 data-key="receta2">Quesadillas de Queso</h3>
+          <p data-key="receta2_desc">Queso fundido dentro de una tortilla recién hecha.</p>
+          <button class="btn-primary view-recipe-btn" data-key="view_recipe">Ver Receta</button>
+        </div>
+        <div class="recipe-card" data-id="3" data-name="Enchiladas Verdes" data-image="https://i.ytimg.com/vi/CvIxC3brtTY/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAgbz6RnzEbSRG0Jy469ttjUIhU6A" data-description="Tortillas rellenas de pollo y bañadas en salsa verde casera." data-ingredients="Pollo, salsa verde, tortillas de maíz, crema, queso fresco" data-steps="1. Cocer y deshebrar el pollo. 2. Preparar salsa verde con tomatillos. 3. Rellenar tortillas y bañar con salsa. 4. Decorar con crema y queso.">
+          <img src="https://guerrerotortillas.com/wp-content/uploads/2021/04/recipe-enchiladas-verdes.jpg" alt="Enchiladas Verdes">
+          <h3 data-key="receta3">Enchiladas Verdes</h3>
+          <p data-key="receta3_desc">Tortillas rellenas de pollo y bañadas en salsa verde.</p>
+          <button class="btn-primary view-recipe-btn" data-key="view_recipe">Ver Receta</button>
+        </div>
+      </div>
+    </section>
+    <section id="productos" class="container">
+      <h2 data-key="productos">Nuestros Productos</h2>
+      <p class="lead" data-key="productos_text">Desde tortillas de maíz nixtamalizado hasta opciones integrales — todo hecho a mano con cariño.</p>
+      <div class="filter-bar">
+        <select id="product-filter" aria-label="Filtrar productos">
+          <option value="all" data-key="filter_all">Todos los productos</option>
+          <option value="maiz" data-key="filter_maiz">Tortillas de Maíz</option>
+          <option value="harina" data-key="filter_harina">Tortillas de Harina</option>
+          <option value="integral" data-key="filter_integral">Tortillas Integrales</option>
+          <option value="tostadas" data-key="filter_tostadas">Tostadas</option>
+          <option value="nopal" data-key="filter_nopal">Tortillas de Nopal</option>
+          <option value="maiz-azul" data-key="filter_maiz_azul">Tortillas de Maíz Azul</option>
+        </select>
+      </div>
+      <div class="product-grid">
+        <div class="product-card" data-id="1" data-name="Tortillas de Maíz" data-price="3.99" data-image="https://encrypted-tbn0.gstatic.com/images?q=SlFf6zh8FCEnasc3o4yDUNux5daSjqgvnmDw&s" data-tags="Sin Gluten · Tradicional" data-description="Tortillas tradicionales de maíz nixtamalizado. Ingredientes: maíz, agua, cal. <strong>Sin conservadores.</strong> Ideales para tacos, enchiladas o guisados favoritos." data-type="maiz">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=RxyAbV-XzKH2KJR62p38A82bNuhnpeNLOqeQ&s" alt="Tortillas de Maíz">
+          <h3 data-key="producto1">Tortillas de Maíz</h3>
+          <div class="price">$3.99</div>
+          <div class="tags" data-key="producto1_tags">Sin Gluten · Tradicional</div>
+          <div class="product-footer">
+            <button class="add-btn add-to-cart-btn" data-key="agregarCarrito">Agregar</button>
+            <small data-key="producto1_small">Perfectas para tacos</small>
+          </div>
+        </div>
+        <div class="product-card" data-id="2" data-name="Tortillas de Harina" data-price="4.49" data-image="https://i.ytimg.com/vi/d-g4RNDqgmc/maxresdefault.jpg" data-tags="Suaves · Versátiles" data-description="Hechas a mano con harina de trigo premium, agua, sal y un toque de aceite. Su textura suave y flexible las hace ideales para burritos, quesadillas o pizzas caseras." data-type="harina">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/NCI_flour_tortillas.jpg" alt="Tortillas de Harina">
+          <h3 data-key="producto2">Tortillas de Harina</h3>
+          <div class="price">$4.49</div>
+          <div class="tags" data-key="producto2_tags">Suaves · Versátiles</div>
+          <div class="product-footer">
+            <button class="add-btn add-to-cart-btn" data-key="agregarCarrito">Agregar</button>
+            <small data-key="producto2_small">Ideales para wraps</small>
+          </div>
+        </div>
+        <div class="product-card" data-id="3" data-name="Tortillas Integral" data-price="4.99" data-image="https://mmmole.com/wp-content/uploads/2022/04/whole-wheat-tortillas-12.jpg" data-tags="Alta fibra · Saludable" data-description="Tortillas de trigo integral, ricas en fibra y nutrientes. Ingredientes: trigo integral, agua, sal. Perfectas para dietas balanceadas sin sacrificar sabor." data-type="integral">
+          <img src="https://latexana.mx/wp-content/uploads/2020/08/7024-1.jpg" alt="Tortillas de Trigo Integral">
+          <h3 data-key="producto3">Tortillas Integral</h3>
+          <div class="price">$4.99</div>
+          <div class="tags" data-key="producto3_tags">Alta fibra · Saludable</div>
+          <div class="product-footer">
+            <button class="add-btn add-to-cart-btn" data-key="agregarCarrito">Agregar</button>
+            <small data-key="producto3_small">Opción nutritiva</small>
+          </div>
+        </div>
+        <div class="product-card" data-id="4" data-name="Tostadas Crujientes" data-price="3.49" data-image="https://encrypted-tbn0.gstatic.com/images?q=QFqLjth-OUJHlOcyCLdmXHTVV6I5BRsUleUQ&s" data-tags="Crujientes · Clásicas" data-description="Tostadas de maíz artesanal, ligeramente doradas y con el punto justo de crocancia. El complemento perfecto para cualquier guisado, ceviche o creaciones propias." data-type="tostadas">
+          <img src="https://adama.com.mx/cdn/shop/products/tostadas_1200x1200.jpg?v=1622148898" alt="Tostadas">
+          <h3 data-key="producto4">Tostadas</h3>
+          <div class="price">$3.49</div>
+          <div class="tags" data-key="producto4_tags">Crujientes · Clásicas</div>
+          <div class="product-footer">
+            <button class="add-btn add-to-cart-btn" data-key="agregarCarrito">Agregar</button>
+            <small data-key="producto4_small">Crujientes y doradas</small>
+          </div>
+        </div>
+        <div class="product-card" data-id="5" data-name="Tortillas de Fresa" data-price="4.29" data-image="https://encrypted-tbn0.gstatic.com/images?q=RcGcElsXph1co8DiuR_g6mzhveEGG61gV3Kg&s" data-tags="Saludable · Tradicional" data-description="Tortillas artesanales con fresa fresca, ricas en fibra y antioxidantes. Ingredientes: harina, fresa, agua <strong>Sin conservadores.</strong> Ideales para tacos saludables." data-type="nopal">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7ixCyeeSTgRLtpaaWenREnOoDcgc1auZJ2l4tcatwOoEexccezBJE4cl8cveZtspnpQpDjL5JtapiGk7DEAhjVlOtJHjQGouaT5Q59K2rgcFy_htSr1_Ufdesv5YTzeZlI33i2oKMLTE/s1200/1+Tortillas+de+Harina+Dulces.jpg" alt="Tortillas de Fresa">
+          <h3 data-key="producto5">Tortillas de Fresa</h3>
+          <div class="price">$4.29</div>
+          <div class="tags" data-key="producto5_tags">Saludable · Tradicional</div>
+          <div class="product-footer">
+            <button class="add-btn add-to-cart-btn" data-key="agregarCarrito">Agregar</button>
+            <small data-key="producto5_small">Perfectas para dietas saludables</small>
+          </div>
+        </div>
+        <div class="product-card" data-id="6" data-name="Tostadas de Maíz Azul" data-price="3.79" data-image="https://comandanta.com/wp-content/uploads/tostadas_maiz_azul_5.jpg" data-tags="Crujientes · Tradicional" data-description="Tostadas hechas con maíz azul artesanal, con un sabor único y textura crujiente. Perfectas para ceviches o antojitos mexicanos." data-type="tostadas">
+          <img src="https://milpaviva.com.mx/cdn/shop/files/10_6c26f50d-fc7a-4535-803e-9e8277264a0b.png?v=1716514319&width=1080" alt="Tostadas de Maíz Azul">
+          <h3 data-key="producto6">Tostadas de Maíz Azul</h3>
+          <div class="price">$3.79</div>
+          <div class="tags" data-key="producto6_tags">Crujientes · Tradicional</div>
+          <div class="product-footer">
+            <button class="add-btn add-to-cart-btn" data-key="agregarCarrito">Agregar</button>
+            <small data-key="producto6_small">Sabor único y crujiente</small>
+          </div>
+        </div>
+        <div class="product-card" data-id="7" data-name="Tortillas de Maíz Azul" data-price="4.19" data-image="https://images.unsplash.com/photo-1688940737480-bee66f221b61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080" data-tags="Sin Gluten · Auténtico" data-description="Tortillas de maíz azul nixtamalizado, llenas de sabor y tradición. Ingredientes: maíz azul, agua, cal. <strong>Sin conservadores.</strong> Ideales para platillos tradicionales." data-type="maiz-azul">
+          <img src="https://images.unsplash.com/photo-1688940737480-bee66f221b61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080" alt="Tortillas de Maíz Azul">
+          <h3 data-key="producto7">Tortillas de Maíz Azul</h3>
+          <div class="price">$4.19</div>
+          <div class="tags" data-key="producto7_tags">Sin Gluten · Auténtico</div>
+          <div class="product-footer">
+            <button class="add-btn add-to-cart-btn" data-key="agregarCarrito">Agregar</button>
+            <small data-key="producto7_small">Perfectas para enchiladas</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  <section class="sede-section">
+  <div class="sede-container">
+
+    <div class="sede-info">
+      <h2 class="sede-title">Nuestra Sede Principal</h2>
+      <p class="sede-subtitle">
+        Visítanos en nuestro local ubicado en la Central de Abastos de Ecatepec.
+      </p>
+
+      <!-- TARJETA 1 -->
+      <div class="sede-card">
+        <div class="icon-circle">
+          📍
+        </div>
+        <div>
+          <h3>Dirección</h3>
+          <p>Fracción la Coyotera del Ejido, Av. Nopaltepec, 54748 Cuautitlán Izcalli, Méx.</p>
+        </div>
+      </div>
+
+      <!-- TARJETA 2 -->
+      <div class="sede-card">
+        <div class="icon-circle">
+          ☎️
+        </div>
+        <div>
+          <h3>Teléfono</h3>
+          <p>(+52) 55 9162 · 1406</p>
+        </div>
+      </div>
+
+      <!-- TARJETA 3 -->
+      <div class="sede-card">
+        <div class="icon-circle">
+          🕒
+        </div>
+        <div>
+          <h3>Horario</h3>
+          <p>Lun - Vie: 9:00 - 18:00<br>Sáb: 10:00 - 14:00</p>
+        </div>
+      </div>
+
+      <a href="https://maps.apple/p/4RhsBHeUYdYor~" class="apple-btn">Abrir en Apple Maps</a>
+    </div>
+
+    <div class="sede-map">
+      <div class="phone-frame">
+        <iframe
+          src="https://maps.google.com/maps?q=central%20de%20abasto%20ecatepec&t=&z=13&ie=UTF8&iwloc=&output=embed">
+
+          <a
+          id="open-apple-maps"
+         class="apple-maps-btn"
+         href="https://maps.apple.com/?q=Fracción+la+Coyotera+del+Ejido,+Av.+Nopaltepec,+54748+Cuautitlán+Izcalli,+Méx"
+         target="_blank"
+         rel="noopener noreferrer"
+         role="button"
+         aria-label="Abrir en Apple Maps"
+>
+  <i class="fab fa-apple" aria-hidden="true" style="margin-right:8px;"></i>
+  Abrir en Apple Maps
+</a>
+
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  </main>
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 data-key="follow_us">Síguenos</h4>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div id="cart-items" class="cart-drawer" aria-hidden="true">
+    <h3 data-key="cart">Carrito de Compras</h3>
+    <ul id="cart-list"></ul>
+    <div class="cart-summary">
+      <strong data-key="total">Total:</strong>
+      <div><span id="cart-currency">MXN</span> <span id="cart-total">0.00</span></div>
+    </div>
+    <div class="cart-actions">
+      <button id="close-cart-btn" class="icon-btn" data-key="close">Cerrar</button>
+      <button id="checkout-btn" class="btn-primary" data-key="checkout">Pagar</button>
+    </div>
+  </div>
+  <div id="login-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel" role="document">
+      <div class="modal-header">
+        <h3 id="login-modal-title" data-key="welcome">Bienvenido</h3>
+        <button id="close-login-modal-btn" class="icon-btn" aria-label="Cerrar ventana de inicio de sesión">✕</button>
+      </div>
+      <div class="tabs" role="tablist">
+        <button id="tab-login" class="active" role="tab" aria-controls="login-tab" aria-selected="true" data-key="login">Iniciar sesión</button>
+        <button id="tab-register" role="tab" aria-controls="register-tab" aria-selected="false" data-key="register">Registrarse</button>
+      </div>
+      <div id="login-tab" role="tabpanel" aria-labelledby="tab-login">
+        <input id="login-email" type="email" placeholder="Email" aria-label="Correo electrónico">
+        <input id="login-password" type="password" placeholder="Contraseña" aria-label="Contraseña">
+        <button id="login-submit-btn" class="btn-primary" style="width:100%" data-key="login">Iniciar sesión</button>
+      </div>
+      <div id="register-tab" role="tabpanel" aria-labelledby="tab-register" style="display:none">
+        <input id="register-name" type="text" placeholder="Nombre completo" aria-label="Nombre completo">
+        <input id="register-email" type="email" placeholder="Email" aria-label="Correo electrónico">
+        <input id="register-password" type="password" placeholder="Contraseña" aria-label="Contraseña">
+        <button id="register-submit-btn" class="btn-primary" style="width:100%" data-key="register">Crear cuenta</button>
+      </div>
+    </div>
+  </div>
+  <div id="product-detail-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="product-detail-name">Nombre del Producto</h3>
+        <button id="close-product-detail-modal-btn" class="icon-btn" aria-label="Cerrar detalles del producto">✕</button>
+      </div>
+      <div class="product-detail-content">
+        <div class="product-detail-image-wrapper">
+          <img id="product-detail-image" src="" alt="Imagen del Producto" class="product-detail-image">
+        </div>
+        <div class="product-detail-info">
+          <div id="product-detail-price" class="price">$0.00</div>
+          <div id="product-detail-tags" class="tags"></div>
+          <p id="product-detail-description"></p>
+          <div class="product-detail-actions">
+            <div class="modal-qty-selector">
+              <button id="decrease-qty-btn" aria-label="Disminuir cantidad">−</button>
+              <input type="number" id="product-qty-input" value="1" min="1" aria-label="Cantidad del producto">
+              <button id="increase-qty-btn" aria-label="Aumentar cantidad">+</button>
+            </div>
+            <button id="modal-add-to-cart-btn" class="btn-primary" data-key="agregarCarrito">Agregar al Carrito</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="recipe-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="recipe-detail-name">Nombre de la Receta</h3>
+        <button id="close-recipe-modal-btn" class="icon-btn" aria-label="Cerrar detalles de la receta">✕</button>
+      </div>
+      <div class="recipe-detail-content">
+        <img id="recipe-detail-image" src="" alt="Imagen de la Receta">
+        <p id="recipe-detail-description"></p>
+        <h4 data-key="ingredients">Ingredientes</h4>
+        <ul id="recipe-detail-ingredients"></ul>
+        <h4 data-key="steps">Pasos</h4>
+        <ul id="recipe-detail-steps"></ul>
+      </div>
+    </div>
+  </div>
+  <div id="register-success-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel">
+      <h3 data-key="registerSuccess">¡Registro Exitoso!</h3>
+      <p data-key="registerSuccessMessage">Tu cuenta ha sido creada con éxito. Revisa tu correo para promociones exclusivas.</p>
+      <button id="close-register-success-btn" class="btn-primary" data-key="continue">Continuar</button>
+    </div>
+  </div>
+  <div id="custom-dialog" class="dialog" role="alertdialog" aria-hidden="true" aria-live="polite">
+    <p id="dialog-message"></p>
+    <div class="dialog-actions">
+      <button id="close-dialog-btn" class="btn-primary" data-key="accept">Aceptar</button>
+    </div>
+  </div>
+  <button id="scroll-to-top" aria-label="Volver arriba"><i class="fas fa-arrow-up"></i></button>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/canvas-confetti/1.6.0/confetti.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
